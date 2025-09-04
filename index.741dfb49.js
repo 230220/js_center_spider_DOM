@@ -1,0 +1,2 @@
+document.addEventListener("DOMContentLoaded",function(){var t=document.querySelector(".wall"),e=document.querySelector(".spider");if(t&&e){"static"===window.getComputedStyle(t).position&&(t.style.position="relative");var o=t.clientWidth,i=t.clientHeight,n=e.offsetWidth,l=e.offsetHeight;e.style.position="absolute",e.style.left=(o-n)/2+"px",e.style.top=(i-l)/2+"px"}});
+//# sourceMappingURL=index.741dfb49.js.map
